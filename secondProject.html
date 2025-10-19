@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chocolate Cake Recipe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="recipe-card">
+    <h1 class="recipe-title">Chocolate Cake</h1>
+    <img src="chocolate-cake.jpg" alt="Chocolate Cake" class="recipe-image" />
+
+    <div class="info">
+      <p><strong>Preparation Time:</strong> 45 minutes</p>
+      <p><strong>Servings:</strong> 6 people</p>
+    </div>
+
+    <button id="toggle-ingredients">Show Ingredients</button>
+    <ul class="ingredients hidden">
+      <li>1 and 1/2 cups of flour</li>
+      <li>1 cup of sugar</li>
+      <li>1/2 cup of cocoa powder</li>
+      <li>2 eggs</li>
+      <li>1/2 cup of butter</li>
+      <li>1 cup of milk</li>
+      <li>1 tsp baking powder</li>
+    </ul>
+
+    <button id="toggle-steps">Show Steps</button>
+    <ol class="steps hidden">
+      <li>Preheat the oven to 180°C.</li>
+      <li>Mix flour, cocoa, and baking powder.</li>
+      <li>Add sugar, eggs, butter, and milk. Stir well.</li>
+      <li>Pour the batter into a greased pan.</li>
+      <li>Bake for 30–35 minutes. Let it cool before serving.</li>
+    </ol>
+
+    <div class="controls">
+      <button id="start-cooking">Start Cooking</button>
+      <button id="next-step" disabled>Next Step</button>
+    </div>
+
+    <div class="progress-bar">
+      <div class="progress"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
